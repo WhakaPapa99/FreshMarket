@@ -1,0 +1,12 @@
+# Gradle and Kotlin caches
+.gradle/
+.kotlin/
+**/build/
+
+# Android Studio and local SDK configuration
+.idea/
+local.properties
+*.iml
+
+# Assignment brief is local reference material, not part of the app source
+Enunciado_Practica_Android_Supermercado.pdf

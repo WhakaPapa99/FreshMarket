@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">FreshMarket</string>
+    <string name="catalog">Catálogo</string>
+    <string name="cart">Cesta</string>
+    <string name="favorites">Favoritos</string>
+    <string name="favorites_subtitle">Tus productos guardados, listos para añadir a la cesta.</string>
+    <string name="favorites_count">%1$d productos guardados</string>
+    <string name="history">Pedidos</string>
+    <string name="language">Idioma</string>
+    <string name="search_hint">Buscar productos</string>
+    <string name="add">Añadir</string>
+    <string name="remove">Quitar</string>
+    <string name="empty_cart">Tu cesta está vacía.</string>
+    <string name="empty_favorites">Aún no tienes favoritos.</string>
+    <string name="empty_products">No hay productos disponibles.</string>
+    <string name="empty_history">No hay pedidos para mostrar.</string>
+    <string name="loading">Cargando…</string>
+    <string name="offline_local">Sin conexión. Se muestran tus datos guardados.</string>
+    <string name="network_error">No se pudo conectar con el servidor.</string>
+    <string name="stock_unavailable">Sin stock; no se puede tramitar este producto.</string>
+    <string name="stock_limit">No hay más unidades disponibles.</string>
+    <string name="total">Total</string>
+    <string name="subtotal">Base imponible</string>
+    <string name="vat">IVA (10%%)</string>
+    <string name="checkout">Confirmar pedido</string>
+    <string name="customer_name">Nombre del cliente</string>
+    <string name="address">Dirección de entrega</string>
+    <string name="order_success">Pedido confirmado</string>
+    <string name="order_failed">No se pudo confirmar. La cesta se ha conservado.</string>
+    <string name="stock_conflict">El stock cambió en el servidor. Revisa la cesta.</string>
+    <string name="category_all">Todas</string>
+</resources>

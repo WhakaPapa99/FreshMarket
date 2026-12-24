@@ -83,7 +83,8 @@ VALUES
   (12, 'Queso curado', 'Aged cheese', 'Queso curado de sabor intenso.', 'Full-flavoured aged cheese.', 'Lácteos', 'Dairy', 4.60, 16, 'imagenes/queso.jpg'),
   (13, 'Yogur natural', 'Natural yoghurt', 'Yogur natural sin azúcar añadido.', 'Natural yoghurt with no added sugar.', 'Lácteos', 'Dairy', 0.55, 40, 'imagenes/yogur.jpg'),
   (14, 'Croissant de mantequilla', 'Butter croissant', 'Croissant hojaldrado recién horneado.', 'Freshly baked flaky butter croissant.', 'Panadería', 'Bakery', 1.20, 18, 'imagenes/croissant.jpg'),
-  (15, 'Zumo de naranja', 'Orange juice', 'Zumo de naranja exprimido.', 'Freshly squeezed orange juice.', 'Bebidas', 'Drinks', 2.45, 13, 'imagenes/zumo_naranja_botella_01.jpg')
+  (15, 'Zumo de naranja', 'Orange juice', 'Zumo de naranja exprimido.', 'Freshly squeezed orange juice.', 'Bebidas', 'Drinks', 2.45, 13, 'imagenes/zumo_naranja_botella_01.jpg'),
+  (16, 'Piña', 'Pineapple', 'Piña fresca', 'Fresh pineapple', 'Frutería', 'Produce', 10.00, 10, 'imagenes/pina.png')
 ON DUPLICATE KEY UPDATE
   nombre_es = VALUES(nombre_es), nombre_en = VALUES(nombre_en),
   descripcion_es = VALUES(descripcion_es), descripcion_en = VALUES(descripcion_en),
